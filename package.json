@@ -4,6 +4,6 @@
 		"sidebar": "node sidebar.js"
 	},
 	"devDependencies": {
-		"vite": "^8.1.6"
+		"vite": "^8.1.7"
 	}
 }
